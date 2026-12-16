@@ -1,0 +1,303 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>TAU RENT — прокат сноубордов и горных лыж в Алматы</title>
+<meta name="description" content="Прокат сноубордов, горных лыж и одежды в Алматы. Полный комплект с одеждой от 6 500 ₸ за сеанс. День, ночь или сутки, бронь через WhatsApp.">
+<meta name="theme-color" content="#1d1d1d">
+<link rel="preload" href="fonts/unbounded-cyrillic-Yq6W-LOTXC.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="img/hero.jpg" as="image" media="(min-width: 761px)">
+<link rel="preload" href="img/hero-m.jpg" as="image" media="(max-width: 760px)">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 34 18%27%3E%3Cpath d=%27M1 17 11 3l6 8 4-5 12 11z%27 fill=%27%231d1d1d%27/%3E%3C/svg%3E">
+<link rel="stylesheet" href="css/fonts.css">
+<link rel="stylesheet" href="css/style.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+
+<header class="hdr" id="hdr">
+  <div class="wrap hdr-in">
+    <a class="logo" href="#top" aria-label="TAU RENT, наверх">
+      <svg viewBox="0 0 34 18" width="30" height="16" aria-hidden="true"><path d="M1 17 11 3l6 8 4-5 12 11z" fill="currentColor"/></svg>
+      <span>TAU<br>RENT</span>
+    </a>
+    <nav class="nav" aria-label="Разделы">
+      <a href="#sets">Комплекты</a>
+      <a href="#price">Прайс</a>
+      <a href="#why">Почему мы</a>
+      <a href="#booking">Бронь</a>
+      <a href="#reviews">Отзывы</a>
+      <a href="#faq">Вопросы</a>
+    </nav>
+    <div class="hdr-right">
+      <a class="hdr-phone" href="tel:+77016572256">+7 701 657-22-56</a>
+      <a class="btn btn-line btn-sm" href="#booking"><span>Забронировать</span><i aria-hidden="true">→</i></a>
+      <button class="burger" id="burger" aria-expanded="false" aria-controls="menu" aria-label="Открыть меню"><span></span><span></span></button>
+    </div>
+  </div>
+  <div class="menu" id="menu" hidden>
+    <nav aria-label="Разделы">
+      <a href="#sets">Комплекты</a>
+      <a href="#price">Прайс</a>
+      <a href="#why">Почему мы</a>
+      <a href="#booking">Бронь</a>
+      <a href="#reviews">Отзывы</a>
+      <a href="#faq">Вопросы</a>
+      <a href="#contacts">Контакты</a>
+    </nav>
+    <a class="menu-phone" href="tel:+77016572256">+7 701 657-22-56</a>
+  </div>
+</header>
+
+<main id="top">
+  <!-- HERO -->
+  <section class="hero">
+    <picture class="hero-media">
+      <source media="(max-width: 760px)" srcset="img/hero-m.jpg">
+      <img src="img/hero.jpg" alt="Сноубордист в облаке снежной пыли" width="2000" height="1333" fetchpriority="high">
+    </picture>
+    <div class="hero-shade" aria-hidden="true"></div>
+    <div class="wrap hero-in">
+      <p class="hero-kicker h-in" style="--d:.1s">Алматы · Шымбулак · сезон 2026/27</p>
+      <h1 class="hero-title">
+        <span class="ln"><span>Прокат</span></span>
+        <span class="ln"><span>сноубордов</span></span>
+        <span class="ln"><span>и горных лыж</span></span>
+      </h1>
+      <div class="hero-bottom h-in" style="--d:.75s">
+        <p class="hero-lead">Подберём размер и настроим крепления за 15&nbsp;минут. Полный комплект с&nbsp;одеждой от&nbsp;6&nbsp;500&nbsp;₸ за&nbsp;сеанс.</p>
+        <div class="hero-cta">
+          <a class="btn btn-line" href="#booking"><span>Забронировать комплект</span><i aria-hidden="true">→</i></a>
+          <a class="hero-link" href="#sets">Посмотреть цены</a>
+        </div>
+      </div>
+    </div>
+    <div class="strip" aria-hidden="true">
+      <div class="strip-track">
+        <span>Прокат сноубордов&nbsp;/ Алматы&nbsp;/ Шымбулак&nbsp;/ День · Ночь · Сутки&nbsp;/ </span><span>Прокат сноубордов&nbsp;/ Алматы&nbsp;/ Шымбулак&nbsp;/ День · Ночь · Сутки&nbsp;/ </span><span>Прокат сноубордов&nbsp;/ Алматы&nbsp;/ Шымбулак&nbsp;/ День · Ночь · Сутки&nbsp;/ </span><span>Прокат сноубордов&nbsp;/ Алматы&nbsp;/ Шымбулак&nbsp;/ День · Ночь · Сутки&nbsp;/ </span>
+      </div>
+    </div>
+  </section>
+
+  <!-- SETS -->
+  <section class="sec" id="sets">
+    <div class="wrap">
+      <div class="sec-head rv">
+        <h2>Комплекты</h2>
+        <p>Всё, чтобы встать на склон: техника, одежда и защита одним тарифом.</p>
+      </div>
+
+      <div class="sets-ctl rv">
+        <div class="seg" role="group" aria-label="Сеанс" id="segSession">
+          <button type="button" data-v="day" aria-pressed="true">День</button>
+          <button type="button" data-v="night" aria-pressed="false">Ночь</button>
+          <button type="button" data-v="full" aria-pressed="false">Сутки</button>
+        </div>
+        <div class="seg" role="group" aria-label="Дни" id="segDays">
+          <button type="button" data-v="0" aria-pressed="true">Будни</button>
+          <button type="button" data-v="1" aria-pressed="false">Выходные</button>
+        </div>
+      </div>
+
+      <div class="sets">
+        <article class="set rv">
+          <div class="set-name"><h3>Детский</h3><p>до 10 лет</p></div>
+          <div class="set-price"><b data-price="kid">6 500 ₸</b><span data-per>день, 08:00–18:00, будни</span></div>
+          <a class="btn btn-line btn-dark" href="#booking" data-book="Детский"><span>Забронировать</span><i aria-hidden="true">→</i></a>
+        </article>
+        <article class="set set-feat rv" style="--d:.08s">
+          <div class="set-name"><h3>Молодёжный</h3><p>до 23 лет, по документу</p></div>
+          <div class="set-price"><b data-price="young">7 500 ₸</b><span data-per>день, 08:00–18:00, будни</span></div>
+          <a class="btn btn-fill" href="#booking" data-book="Молодёжный"><span>Забронировать</span><i aria-hidden="true">→</i></a>
+        </article>
+        <article class="set rv" style="--d:.16s">
+          <div class="set-name"><h3>Взрослый</h3><p>от 23 лет</p></div>
+          <div class="set-price"><b data-price="adult">8 500 ₸</b><span data-per>день, 08:00–18:00, будни</span></div>
+          <a class="btn btn-line btn-dark" href="#booking" data-book="Взрослый"><span>Забронировать</span><i aria-hidden="true">→</i></a>
+        </article>
+      </div>
+
+      <div class="incl rv">
+        <div class="incl-list">
+          <h3>В комплекте</h3>
+          <ul>
+            <li>Сноуборд или лыжи с палками</li>
+            <li>Ботинки</li>
+            <li>Куртка и штаны или комбинезон</li>
+            <li>Шлем</li>
+            <li>Очки</li>
+            <li>Перчатки</li>
+          </ul>
+        </div>
+        <dl class="incl-time">
+          <div><dt>День</dt><dd>08:00–18:00</dd></div>
+          <div><dt>Ночь</dt><dd>18:00–01:00</dd></div>
+          <div><dt>Сутки</dt><dd>24 часа</dd></div>
+        </dl>
+        <figure class="incl-img img-rv"><img src="img/board.jpg" alt="Сноуборд с креплениями в снегу" width="1200" height="800" loading="lazy"></figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRICE -->
+  <section class="sec sec-alt" id="price">
+    <div class="wrap">
+      <div class="sec-head rv">
+        <h2>Прайс по&nbsp;отдельности</h2>
+        <p>Цена за один сеанс. Отметьте, что нужно, — калькулятор посчитает сумму.</p>
+      </div>
+      <div class="price-grid">
+        <div class="plist rv" id="plist"></div>
+        <aside class="calc rv" style="--d:.1s" aria-live="polite">
+          <h3>Ваш набор</h3>
+          <ul class="calc-items" id="calcItems"><li class="calc-empty">Добавьте позиции из прайса кнопкой «+».</li></ul>
+          <div class="calc-ses">
+            <span>Сеансов</span>
+            <div class="qty"><button type="button" id="sesMinus" aria-label="Меньше сеансов">−</button><output id="sesN">1</output><button type="button" id="sesPlus" aria-label="Больше сеансов">+</button></div>
+          </div>
+          <div class="calc-total"><span>Итого</span><b id="calcTotal">0 ₸</b></div>
+          <p class="calc-note" id="calcNote">Оплата при получении, наличными или Kaspi.</p>
+          <a class="btn btn-fill btn-block" href="#booking" id="calcBook"><span>Забронировать набор</span><i aria-hidden="true">→</i></a>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHY -->
+  <section class="sec" id="why">
+    <div class="wrap why">
+      <div class="why-media img-rv"><img src="img/lift.jpg" alt="Кресельный подъёмник на заснеженном склоне" width="1200" height="1482" loading="lazy"></div>
+      <div class="why-body">
+        <h2 class="rv">Почему у&nbsp;нас</h2>
+        <dl class="why-list">
+          <div class="rv"><dt>Подгоняем под вас</dt><dd>Размер ботинок, длина доски, стойка и крепления — настраиваем при выдаче, бесплатно.</dd></div>
+          <div class="rv"><dt>Обслуженный парк</dt><dd>После каждого сезона точим канты и обновляем скользяк. Ботинки сушим и обрабатываем после каждого клиента.</dd></div>
+          <div class="rv"><dt>День, ночь или сутки</dt><dd>Катайтесь днём, вечером при подсветке или берите на 24 часа без спешки.</dd></div>
+          <div class="rv"><dt>Размеры для всей семьи</dt><dd>Детская техника и костюмы есть с 4 лет, так что на склон можно ехать всей семьёй.</dd></div>
+        </dl>
+      </div>
+    </div>
+  </section>
+
+  <!-- BOOKING -->
+  <section class="sec sec-dark" id="booking">
+    <div class="wrap book">
+      <div class="book-intro rv">
+        <h2>Забронировать</h2>
+        <p>Заполните заявку — откроется WhatsApp с готовым сообщением. Мы подтвердим бронь и отложим снаряжение вашего размера.</p>
+        <figure class="book-img img-rv"><img src="img/gondola.jpg" alt="Гондольный подъёмник над снежным склоном" width="1000" height="1500" loading="lazy"></figure>
+      </div>
+      <form class="form rv" id="bookForm" novalidate style="--d:.1s">
+        <div class="f-row">
+          <label class="f"><span>Имя</span><input name="name" type="text" autocomplete="name" required></label>
+          <label class="f"><span>Телефон</span><input name="phone" type="tel" autocomplete="tel" inputmode="tel" placeholder="+7" required></label>
+        </div>
+        <div class="f-row">
+          <label class="f"><span>Дата</span><input name="date" type="date"></label>
+          <label class="f"><span>Сеанс</span>
+            <select name="session">
+              <option value="day">День, 08:00–18:00</option>
+              <option value="night">Ночь, 18:00–01:00</option>
+              <option value="full">Сутки, 24 часа</option>
+            </select>
+          </label>
+        </div>
+        <div class="f-row">
+          <label class="f"><span>Сколько человек</span><input name="people" type="number" min="1" max="30" value="1" inputmode="numeric"></label>
+          <label class="f"><span>Рост и размер обуви</span><input name="size" type="text" placeholder="Например, 175 см, 42"></label>
+        </div>
+        <p class="f-chosen" id="chosen" hidden></p>
+        <p class="f-err" id="formErr" role="alert" hidden></p>
+        <button class="btn btn-fill btn-block" type="submit"><span>Отправить в WhatsApp</span><i aria-hidden="true">→</i></button>
+        <p class="f-ok" id="formOk" hidden>Сообщение готово в WhatsApp — отправьте его, и мы ответим в течение 15 минут.</p>
+      </form>
+    </div>
+  </section>
+
+  <!-- REVIEWS (placeholder) -->
+  <section class="sec sec-alt" id="reviews">
+    <div class="wrap">
+      <div class="sec-head rv">
+        <h2>Отзывы</h2>
+        <p>Здесь будут настоящие отзывы гостей. Тексты ниже — пример оформления, их заменим на реальные.</p>
+      </div>
+      <div class="revs">
+        <figure class="rev rv">
+          <blockquote>«Взяли три комплекта с одеждой на день. Размер подогнали быстро, ботинки удобные, ничего не жало.»</blockquote>
+          <figcaption><span>Гость проката</span><span>пример отзыва</span></figcaption>
+        </figure>
+        <figure class="rev rv" style="--d:.1s">
+          <blockquote>«Забронировали заранее через WhatsApp, к приезду всё уже было отложено. Вернулись вечером без очереди.»</blockquote>
+          <figcaption><span>Гость проката</span><span>пример отзыва</span></figcaption>
+        </figure>
+        <figure class="rev rv" style="--d:.2s">
+          <blockquote>«Приехали с ребёнком, детский комплект нашёлся сразу, крепления настроили под него бесплатно.»</blockquote>
+          <figcaption><span>Гость проката</span><span>пример отзыва</span></figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="sec" id="faq">
+    <div class="wrap faq">
+      <h2 class="rv">Вопросы</h2>
+      <div class="faq-list rv">
+        <details><summary>Что нужно, чтобы взять прокат?</summary><p>Удостоверение личности или паспорт — оставляете в залог на время проката. Для молодёжного тарифа документ должен подтверждать возраст до 23 лет.</p></details>
+        <details><summary>Можно ли забронировать заранее?</summary><p>Да. Оставьте заявку на сайте или напишите в WhatsApp — отложим комплект нужного размера к вашему времени. В выходные и праздники бронь особенно выручает.</p></details>
+        <details><summary>Подберёте размер и настроите крепления?</summary><p>Да, это входит в стоимость. Подгоняем стойку сноуборда (regular или goofy) и затягиваем крепления лыж под ваш вес и уровень катания.</p></details>
+        <details><summary>Что если я опоздаю с возвратом?</summary><p>Сеанс «День» заканчивается в 18:00, «Ночь» — в 01:00. Если нужно больше времени, берите «Сутки»: это выгоднее, чем два сеанса подряд.</p></details>
+        <details><summary>А если сломаю или потеряю снаряжение?</summary><p>Обычные царапины на скользяке — нормальный износ, за них не платят. Серьёзная поломка или потеря возмещается по прайсу, который покажем при выдаче.</p></details>
+      </div>
+    </div>
+  </section>
+  <!-- CONTACTS / MAP -->
+  <section class="sec" id="contacts">
+    <div class="wrap contact">
+      <div class="contact-info rv">
+        <h2>Контакты</h2>
+        <dl class="contact-list">
+          <div><dt>Адрес</dt><dd>Алматы, адрес пункта проката</dd></div>
+          <div><dt>Часы работы</dt><dd>Ежедневно 08:00–01:00</dd></div>
+          <div><dt>Телефон</dt><dd><a href="tel:+77016572256">+7 701 657-22-56</a></dd></div>
+          <div><dt>WhatsApp</dt><dd><a href="https://wa.me/77016572256" target="_blank" rel="noopener">Написать в WhatsApp</a></dd></div>
+        </dl>
+        <a class="btn btn-dark" href="https://2gis.kz/almaty" target="_blank" rel="noopener"><span>Открыть в 2GIS</span><i aria-hidden="true">→</i></a>
+      </div>
+      <div class="contact-map img-rv">
+        <iframe src="https://www.openstreetmap.org/export/embed.html?bbox=76.90%2C43.18%2C77.02%2C43.27&amp;layer=mapnik" title="Карта: Алматы" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        <span class="map-note">Точка на карте появится, когда будет известен точный адрес</span>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-in">
+    <div class="foot-brand">
+      <a class="logo" href="#top"><svg viewBox="0 0 34 18" width="30" height="16" aria-hidden="true"><path d="M1 17 11 3l6 8 4-5 12 11z" fill="currentColor"/></svg><span>TAU<br>RENT</span></a>
+      <p>Прокат сноубордов и горных лыж</p>
+    </div>
+    <dl class="foot-contacts">
+      <div><dt>Адрес</dt><dd>Алматы, адрес пункта проката</dd></div>
+      <div><dt>Часы работы</dt><dd>Ежедневно 08:00–01:00</dd></div>
+      <div><dt>Телефон</dt><dd><a href="tel:+77016572256">+7 701 657-22-56</a></dd></div>
+    </dl>
+    <nav class="foot-nav" aria-label="Разделы">
+      <a href="#sets">Комплекты</a><a href="#price">Прайс</a><a href="#why">Почему мы</a><a href="#booking">Бронь</a><a href="#reviews">Отзывы</a><a href="#faq">Вопросы</a>
+    </nav>
+  </div>
+  <div class="wrap foot-bottom">
+    <p>Демо-сайт. Телефон, адрес и цены указаны для примера.</p>
+    <p>Фото: Unsplash — nQz49efZEFs, Eugenia Pan'kiv, Anna, Alexandra Luniel.</p>
+  </div>
+</footer>
+
+<a class="fab" id="fab" href="https://wa.me/77016572256" target="_blank" rel="noopener" aria-label="Написать в WhatsApp">
+  <svg viewBox="0 0 32 32" width="28" height="28" aria-hidden="true"><path fill="currentColor" d="M16 3C9.4 3 4 8.3 4 14.9c0 2.3.7 4.5 1.9 6.4L4 29l7.9-1.8c1.8 1 3.9 1.5 6.1 1.5 6.6 0 12-5.3 12-11.9S22.6 3 16 3zm0 21.8c-1.9 0-3.7-.5-5.3-1.5l-.4-.2-4.7 1.1 1.1-4.5-.3-.4a9.7 9.7 0 0 1-1.5-5.3c0-5.4 4.5-9.9 10-9.9s10 4.4 10 9.9-3.5 10.8-8.9 10.8zm5.5-7.4c-.3-.2-1.8-.9-2-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7.1a8.1 8.1 0 0 1-4-3.5c-.3-.5.3-.5.8-1.6.1-.2 0-.4 0-.5l-1-2.3c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4s-1.1 1-1.1 2.5 1.1 2.9 1.3 3.1a11.4 11.4 0 0 0 4.4 3.9c1.6.7 2.3.7 3.1.6.5-.1 1.8-.7 2-1.4s.2-1.3.2-1.4-.3-.2-.6-.3z"/></svg>
+</a>
+
+<script src="js/main.js"></script>
+</body>
+</html>
