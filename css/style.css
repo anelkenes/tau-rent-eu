@@ -9,8 +9,8 @@
   --green:#1f4d3a;
   --green-h:#173b2c;
   --green-soft:#e6efe9;
-  --lime:#c6f432;
-  --lime-h:#d4ff4a;
+  --lime:#1faf54;
+  --lime-h:#23c25e;
   --white:#fff;
   --display:'Unbounded','Arial Black',sans-serif;
   --text:'Manrope',system-ui,-apple-system,'Segoe UI',sans-serif;
@@ -43,8 +43,8 @@ button{font:inherit;color:inherit}
 .btn-line:hover{--bg:#fff;--fg:var(--ink);--bd:#fff}
 .btn-dark{--fg:var(--ink);--bd:var(--ink)}
 .btn-dark:hover{--bg:var(--ink);--fg:#fff}
-.btn-fill{--bg:var(--lime);--fg:var(--ink);--bd:var(--lime)}
-.btn-fill:hover{--bg:var(--lime-h);--fg:var(--ink);--bd:var(--lime-h)}
+.btn-fill{--bg:var(--lime);--fg:#fff;--bd:var(--lime)}
+.btn-fill:hover{--bg:var(--lime-h);--fg:#fff;--bd:var(--lime-h)}
 .btn-light{--bg:#fff;--fg:var(--green);--bd:#fff}
 .btn-light:hover{--bg:var(--green-soft);--fg:var(--green-h);--bd:var(--green-soft)}
 .btn-sm{min-height:42px;padding:0 18px;gap:12px}
@@ -123,7 +123,7 @@ button{font:inherit;color:inherit}
 .seg{display:inline-flex;border:1px solid var(--green)}
 .seg button{border:0;background:transparent;padding:0 20px;min-height:44px;font-size:.8125rem;font-weight:600;letter-spacing:.12em;text-transform:uppercase;cursor:pointer;transition:background-color .2s,color .2s}
 .seg button+button{border-left:1px solid var(--green)}
-.seg button[aria-pressed="true"]{background:var(--lime);color:var(--ink)}
+.seg button[aria-pressed="true"]{background:var(--lime);color:#fff;border-color:var(--lime)}
 .seg button:hover:not([aria-pressed="true"]){background:rgba(29,29,29,.08)}
 .sets{display:grid;gap:16px}
 .set{display:grid;grid-template-columns:1.1fr .9fr auto;align-items:center;gap:24px 40px;border:1px solid var(--ink);padding:clamp(24px,3vw,40px) clamp(22px,3vw,44px);transition:background-color .25s var(--ease)}
@@ -132,10 +132,10 @@ button{font:inherit;color:inherit}
 .set-name p{margin-top:8px;color:var(--ink-2)}
 .set-price b{display:block;font-family:var(--display);font-weight:700;font-size:clamp(1.625rem,3vw,2.5rem);letter-spacing:-.01em;font-variant-numeric:tabular-nums;line-height:1}
 .set-price span{display:block;margin-top:10px;font-size:.875rem;color:var(--ink-2)}
-.set-feat{background:var(--lime);color:var(--ink);border-color:var(--lime)}
+.set-feat{background:var(--lime);color:#fff;border-color:var(--lime)}
 .set-feat:hover{background:var(--lime)}
-.set-feat .set-name p,.set-feat .set-price span{color:rgba(23,32,27,.75)}
-.set-feat :focus-visible{outline-color:var(--ink)}
+.set-feat .set-name p,.set-feat .set-price span{color:rgba(255,255,255,.85)}
+.set-feat :focus-visible{outline-color:#fff}
 
 .incl{display:grid;grid-template-columns:1.2fr .8fr 1fr;gap:32px 48px;margin-top:clamp(40px,5vw,72px);align-items:start}
 .incl h3{font-size:1rem;margin-bottom:18px}
@@ -159,7 +159,7 @@ button{font:inherit;color:inherit}
 .prow-price{font-variant-numeric:tabular-nums;font-weight:600;white-space:nowrap}
 .qty{display:inline-flex;align-items:center;border:1px solid var(--ink)}
 .qty button{width:40px;height:40px;border:0;background:transparent;font-size:1.125rem;cursor:pointer;transition:background-color .2s,color .2s}
-.qty button:hover{background:var(--lime);color:var(--ink)}
+.qty button:hover{background:var(--lime);color:#fff}
 .qty output,.qty span{min-width:32px;text-align:center;font-variant-numeric:tabular-nums;font-weight:600}
 .calc{position:sticky;top:100px;border:1px solid var(--ink);background:var(--bg);padding:clamp(22px,2.5vw,32px)}
 .calc h3{font-size:1.125rem;margin-bottom:18px}
@@ -309,5 +309,5 @@ details p{padding:0 40px 24px 0;color:var(--ink-2);max-width:64ch}
 /* light hero: text sits on the bright snow at the bottom */
 .hero .hero-kicker{color:var(--ink);font-weight:700}
 .hero .btn-line{--fg:var(--green);--bd:var(--green)}
-.hero .btn-line:hover{--bg:var(--lime);--fg:var(--ink);--bd:var(--lime)}
+.hero .btn-line:hover{--bg:var(--lime);--fg:#fff;--bd:var(--lime)}
 .hero-link{color:var(--ink)}
