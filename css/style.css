@@ -229,9 +229,9 @@ details p{padding:0 40px 24px 0;color:var(--ink-2);max-width:64ch}
 .foot-bottom{display:flex;justify-content:space-between;gap:12px 32px;flex-wrap:wrap;margin-top:56px;padding-top:22px;border-top:1px solid var(--hair);font-size:.8125rem;color:var(--ink-2)}
 
 /* whatsapp */
-.fab{position:fixed;right:20px;bottom:20px;z-index:40;width:56px;height:56px;border-radius:50%;background:#1faf54;color:#fff;display:grid;place-items:center;text-decoration:none;transition:background-color .2s,opacity .35s,transform .35s var(--ease)}
+.fab{position:fixed;right:20px;bottom:20px;z-index:40;width:56px;height:56px;border-radius:50%;background:#c6f432;color:#1f4d3a;display:grid;place-items:center;text-decoration:none;transition:background-color .2s,opacity .35s,transform .35s var(--ease)}
 .fab.hide{opacity:0;transform:translateY(12px);pointer-events:none}
-.fab:hover{background:#178a42}
+.fab:hover{background:#d4ff4a}
 
 /* responsive */
 @media (max-width:1024px){
